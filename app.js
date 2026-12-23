@@ -13,7 +13,6 @@ const TEAM = [['Sheshunath Babu T. V.', 'President', '99022 93854'], ['Suhas Tan
 const SCENES = [
   ['s1', 'Our guests arrive', 'Families, elders and well-wishers take their seats, and the ground fills with conversation.', '17th Annual Fair', '8%'],
   ['s2', 'The hosts step forward', 'Two confident voices greet the gathering, and the celebration finds its rhythm.', '19th Annual Fair', '48%'],
-  ['s3', 'Words from the podium', 'A thoughtful address reminds everyone why this day matters.', '17th Annual Fair', '68%'],
   ['s4', 'A student holds the stage', 'One performer, one stage, and an audience that cannot look away.', '17th Annual Fair', '46%'],
   ['s5', 'Dancers in step', 'Weeks of practice become a few minutes of perfect harmony.', '17th Annual Fair', '46%'],
   ['s6', 'A drama unfolds', 'Costume, dialogue and emotion turn young students into storytellers.', '17th Annual Fair', '24%'],

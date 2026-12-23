@@ -80,7 +80,7 @@ h1{font:400 clamp(44px,8vw,96px)/1.05 "Abril Fatface",Georgia,serif;color:var(--
 
 
 /* theatre */
-.story{padding:0;height:780vh;height:780svh;overflow:visible}.theatre{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;background:var(--deep)}
+.story{padding:0;height:690vh;height:690svh;overflow:visible}.theatre{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;background:var(--deep)}
 .theatre>*{position:absolute}.glow{inset:0;background:radial-gradient(ellipse 70% 60% at 50% 45%,#6d4a5c 0,#281d3100 100%)}
 .play{inset:76px 0 0;display:grid;grid-template-rows:auto auto auto;align-content:center;justify-items:center;gap:clamp(14px,2.6svh,26px);padding:0 max(20px,5vw) 14px}
 .screen{--sw:min(90vw,1080px,calc((100svh - 372px)*1.7778));position:relative;width:var(--sw);aspect-ratio:16/9;border-radius:18px;overflow:hidden;background:var(--deep);box-shadow:0 0 0 2px var(--gold),0 0 0 9px #35283f,0 0 0 10px #c2903580,0 26px 60px #0d0713b3}
